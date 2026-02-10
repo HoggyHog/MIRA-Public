@@ -1,0 +1,465 @@
+{
+    "classes": [
+      {
+        "class": 9,
+        "subjects": [
+          {
+            "subject": "Physics",
+            "chapters": [
+              {
+                "chapter": "Motion",
+                "topics": [
+                  "Distance and Displacement",
+                  "Uniform and Non-uniform Motion",
+                  "Equations of Motion"
+                ]
+              },
+              {
+                "chapter": "Force and Laws of Motion",
+                "topics": [
+                  "Balanced and Unbalanced Forces",
+                  "Newton’s Laws of Motion",
+                  "Conservation of Momentum"
+                ]
+              },
+              {
+                "chapter": "Gravitation",
+                "topics": [
+                  "Universal Law of Gravitation",
+                  "Free Fall",
+                  "Mass and Weight"
+                ]
+              },
+              {
+                "chapter": "Work and Energy",
+                "topics": [
+                  "Work",
+                  "Kinetic Energy",
+                  "Law of Conservation of Energy"
+                ]
+              },
+              {
+                "chapter": "Sound",
+                "topics": [
+                  "Nature of Sound and Its Propagation",
+                  "Characteristics of a Sound Wave",
+                  "Applications of Ultrasound"
+                ]
+              }
+            ]
+          },
+          {
+            "subject": "Chemistry",
+            "chapters": [
+              {
+                "chapter": "Matter in Our Surroundings",
+                "topics": [
+                  "Physical Nature of Matter",
+                  "Change of State",
+                  "Evaporation"
+                ]
+              },
+              {
+                "chapter": "Is Matter Around Us Pure",
+                "topics": [
+                  "Types of Mixtures",
+                  "Separation of Components of a Mixture",
+                  "Physical and Chemical Changes"
+                ]
+              },
+              {
+                "chapter": "Atoms and Molecules",
+                "topics": [
+                  "Laws of Chemical Combination",
+                  "Mole Concept",
+                  "Writing Chemical Formulae"
+                ]
+              },
+              {
+                "chapter": "Structure of the Atom",
+                "topics": [
+                  "Discovery of Sub-Atomic Particles",
+                  "Bohr’s Model of an Atom",
+                  "Distribution of Electrons in Different Orbits"
+                ]
+              },
+              {
+                "chapter": "Natural Resources",
+                "topics": [
+                  "Air",
+                  "Water",
+                  "Biogeochemical Cycles"
+                ]
+              }
+            ]
+          },
+          {
+            "subject": "Biology",
+            "chapters": [
+              {
+                "chapter": "The Fundamental Unit of Life",
+                "topics": [
+                  "Cell Envelope",
+                  "Nucleus",
+                  "Cytoplasm"
+                ]
+              },
+              {
+                "chapter": "Diversity in Living Organisms",
+                "topics": [
+                  "Basis of Classification",
+                  "Plant Kingdom",
+                  "Animal Kingdom"
+                ]
+              },
+              {
+                "chapter": "Why Do We Fall Ill",
+                "topics": [
+                  "Health and Its Failure",
+                  "Diseases",
+                  "Infectious and Non-infectious Diseases"
+                ]
+              },
+              {
+                "chapter": "Natural Resources",
+                "topics": [
+                  "Air",
+                  "Water",
+                  "Biogeochemical Cycles"
+                ]
+              },
+              {
+                "chapter": "Improvement in Food Resources",
+                "topics": [
+                  "Crop Production and Management",
+                  "Crop Variety Improvement",
+                  "Animal Husbandry"
+                ]
+              }
+            ]
+          },
+          {
+            "subject": "Mathematics",
+            "chapters": [
+              {
+                "chapter": "Number Systems",
+                "topics": [
+                  "Introduction",
+                  "Irrational Numbers",
+                  "Real Numbers and Their Decimal Expansions"
+                ]
+              },
+              {
+                "chapter": "Polynomials",
+                "topics": [
+                  "Introduction",
+                  "Zeroes of a Polynomial",
+                  "Remainder Theorem"
+                ]
+              },
+              {
+                "chapter": "Linear Equations in Two Variables",
+                "topics": [
+                  "Introduction",
+                  "Solution of a Linear Equation in Two Variables",
+                  "Graph of a Linear Equation in Two Variables"
+                ]
+              },
+              {
+                "chapter": "Lines and Angles",
+                "topics": [
+                  "Basic Terms and Definitions",
+                  "Parallel Lines and a Transversal",
+                  "Angle Sum Property of a Triangle"
+                ]
+              },
+              {
+                "chapter": "Areas of Parallelograms and Triangles",
+                "topics": [
+                  "Figures on the Same Base and Between the Same Parallels",
+                  "Parallelograms on the Same Base and Between the Same Parallels",
+                  "Triangles on the Same Base and Between the Same Parallels"
+                ]
+              }
+            ]
+          },
+          {
+            "subject": "Social Science",
+            "chapters": [
+              {
+                "chapter": "The French Revolution",
+                "topics": [
+                  "The Outbreak of the Revolution",
+                  "France Abolishes Monarchy and Becomes a Republic",
+                  "Did Women Have a Revolution?"
+                ]
+              },
+              {
+                "chapter": "Socialism in Europe and the Russian Revolution",
+                "topics": [
+                  "The Age of Social Change",
+                  "The Russian Revolution",
+                  "The Global Influence of the Russian Revolution and the USSR"
+                ]
+              },
+              {
+                "chapter": "India — Size and Location",
+                "topics": [
+                  "Location",
+                  "India and the World",
+                  "India’s Neighbours"
+                ]
+              },
+              {
+                "chapter": "What Is Democracy? Why Democracy?",
+                "topics": [
+                  "Why Democracy?",
+                  "Features of Democracy",
+                  "Broader Meaning of Democracy"
+                ]
+              },
+              {
+                "chapter": "Poverty as a Challenge",
+                "topics": [
+                  "Two Typical Cases of Poverty",
+                  "Vulnerable Groups",
+                  "Inter-State Disparities"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "class": 10,
+        "subjects": [
+          {
+            "subject": "Physics",
+            "chapters": [
+              {
+                "chapter": "Electricity",
+                "topics": [
+                  "Electric Current and Circuit",
+                  "Electric Power",
+                  "Heating Effect of Electric Current"
+                ]
+              },
+              {
+                "chapter": "Magnetic Effects of Electric Current",
+                "topics": [
+                  "Magnetic Field and Field Lines",
+                  "Electromagnetic Induction",
+                  "Domestic Electric Circuits"
+                ]
+              },
+              {
+                "chapter": "Light – Reflection and Refraction",
+                "topics": [
+                  "Reflection of Light",
+                  "Image Formation by Spherical Mirrors",
+                  "Refraction of Light by Spherical Lenses"
+                ]
+              },
+              {
+                "chapter": "The Human Eye and the Colourful World",
+                "topics": [
+                  "The Human Eye",
+                  "Defects of Vision and Their Correction",
+                  "Scattering of Light"
+                ]
+              },
+              {
+                "chapter": "Sources of Energy",
+                "topics": [
+                  "Renewable and Non-Renewable Sources of Energy",
+                  "Thermal Power Plants",
+                  "Biogas Plant"
+                ]
+              }
+            ]
+          },
+          {
+            "subject": "Chemistry",
+            "chapters": [
+              {
+                "chapter": "Chemical Reactions and Equations",
+                "topics": [
+                  "Chemical Equations",
+                  "Types of Chemical Reactions",
+                  "Effects of Oxidation Reactions in Everyday Life"
+                ]
+              },
+              {
+                "chapter": "Acids, Bases and Salts",
+                "topics": [
+                  "Chemical Properties of Acids and Bases",
+                  "Strength of Acids or Bases",
+                  "Common Salts and Their Uses"
+                ]
+              },
+              {
+                "chapter": "Metals and Non-metals",
+                "topics": [
+                  "Physical Properties of Metals and Non-metals",
+                  "Chemical Properties of Metals",
+                  "Corrosion"
+                ]
+              },
+              {
+                "chapter": "Carbon and its Compounds",
+                "topics": [
+                  "Covalent Bonding in Carbon Compounds",
+                  "Homologous Series",
+                  "Ethanol and Ethanoic Acid"
+                ]
+              },
+              {
+                "chapter": "Periodic Classification of Elements",
+                "topics": [
+                  "Modern Periodic Table",
+                  "Trends in the Modern Periodic Table",
+                  "Achievements of Mendeleev’s Periodic Table"
+                ]
+              }
+            ]
+          },
+          {
+            "subject": "Biology",
+            "chapters": [
+              {
+                "chapter": "Life Processes",
+                "topics": [
+                  "Nutrition",
+                  "Respiration",
+                  "Transportation"
+                ]
+              },
+              {
+                "chapter": "Control and Coordination",
+                "topics": [
+                  "Animals — Nervous System",
+                  "Animals — Hormonal Coordination",
+                  "Plant Hormones"
+                ]
+              },
+              {
+                "chapter": "How Do Organisms Reproduce",
+                "topics": [
+                  "Asexual Reproduction",
+                  "Sexual Reproduction in Human Beings",
+                  "Reproductive Health"
+                ]
+              },
+              {
+                "chapter": "Heredity and Evolution",
+                "topics": [
+                  "Heredity",
+                  "Inheritance of Traits",
+                  "Evolution"
+                ]
+              },
+              {
+                "chapter": "Environment",
+                "topics": [
+                  "Ecosystem",
+                  "Food Chains and Food Webs",
+                  "Environmental Problems"
+                ]
+              }
+            ]
+          },
+          {
+            "subject": "Mathematics",
+            "chapters": [
+              {
+                "chapter": "Real Numbers",
+                "topics": [
+                  "Euclid’s Division Lemma",
+                  "Fundamental Theorem of Arithmetic",
+                  "Revisiting Irrational Numbers"
+                ]
+              },
+              {
+                "chapter": "Polynomials",
+                "topics": [
+                  "Geometrical Meaning of the Zeroes of a Polynomial",
+                  "Relationship Between Zeroes and Coefficients of a Polynomial",
+                  "Division Algorithm for Polynomials"
+                ]
+              },
+              {
+                "chapter": "Pair of Linear Equations in Two Variables",
+                "topics": [
+                  "Graphical Method",
+                  "Algebraic Methods",
+                  "Equations Reducible to a Pair of Linear Equations in Two Variables"
+                ]
+              },
+              {
+                "chapter": "Triangles",
+                "topics": [
+                  "Similar Figures",
+                  "Criteria for Similarity of Triangles",
+                  "Areas of Similar Triangles"
+                ]
+              },
+              {
+                "chapter": "Circles",
+                "topics": [
+                  "Tangent to a Circle",
+                  "Number of Tangents from a Point on a Circle",
+                  "Theorem: Tangent Perpendicular to the Radius"
+                ]
+              }
+            ]
+          },
+          {
+            "subject": "Social Science",
+            "chapters": [
+              {
+                "chapter": "The Rise of Nationalism in Europe",
+                "topics": [
+                  "The French Revolution and the Idea of the Nation",
+                  "The Making of Nationalism in Europe",
+                  "The Age of Revolutions: 1830–1848"
+                ]
+              },
+              {
+                "chapter": "Nationalism in India",
+                "topics": [
+                  "The First World War, Khilafat and Non-Cooperation",
+                  "Civil Disobedience Movement",
+                  "The Sense of Collective Belonging"
+                ]
+              },
+              {
+                "chapter": "Resources and Development",
+                "topics": [
+                  "Classification of Resources",
+                  "Development of Resources",
+                  "Land Resources"
+                ]
+              },
+              {
+                "chapter": "Power Sharing",
+                "topics": [
+                  "Why Power Sharing Is Desirable",
+                  "Forms of Power Sharing",
+                  "Power Sharing in Contemporary India"
+                ]
+              },
+              {
+                "chapter": "Sectors of the Indian Economy",
+                "topics": [
+                  "Sectors of Economic Activities",
+                  "Comparing the Three Sectors",
+                  "Organised and Unorganised Sectors"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+  

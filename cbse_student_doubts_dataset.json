@@ -1,0 +1,536 @@
+{
+  "dataset_info": {
+    "name": "CBSE Student Doubts Dataset - Grades 9 & 10",
+    "description": "A comprehensive collection of authentic student queries across Mathematics, Science, and Social Science for CBSE Class 9 and 10. This dataset captures real student language patterns ranging from formal textbook-style questions to casual chat queries, designed to evaluate LLM performance in educational contexts. Each entry includes subject classification, grade level, topic hierarchy, the actual student doubt, and the type of explanation required.",
+    "total_entries": 60,
+    "subjects": ["Mathematics", "Science", "Social Science"],
+    "grades": [9, 10],
+    "explanation_types": [
+      "step_by_step_solution",
+      "concept_explanation",
+      "detailed_answer"
+    ]
+  },
+  "doubts": [
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Polynomials",
+      "subtopic": "Zeroes of Polynomial",
+      "doubt": "If α and β are zeroes of polynomial x² - 5x + 6, then why is α + β equal to 5 and not -5? I'm confused about the sign",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Gravitation",
+      "subtopic": "Mass and Weight",
+      "doubt": "Why does weight of an object change on moon but mass remains same? Aren't they both measuring the same thing?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Quadratic Equations",
+      "subtopic": "Discriminant",
+      "doubt": "How to find the value of k if the equation 2x² + kx + 3 = 0 has equal roots? Please solve step by step",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Atoms and Molecules",
+      "subtopic": "Mole Concept",
+      "doubt": "What is the difference between molecular mass and molar mass? Both seem to give same values, so why two different terms?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 9,
+      "topic": "Physical Features of India",
+      "subtopic": "Northern Mountains",
+      "doubt": "Why are Himalayas called young fold mountains while Aravalli is called old fold mountains? What's the difference?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Triangles",
+      "subtopic": "Similarity of Triangles",
+      "doubt": "In two similar triangles ABC and PQR, if AB/PQ = 2/3, then what will be ratio of their areas and why do we square it?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Acids, Bases and Salts",
+      "subtopic": "pH Scale",
+      "doubt": "If pH of solution A is 6 and solution B is 8, which one is more acidic and by how many times? How to calculate this?",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Coordinate Geometry",
+      "subtopic": "Distance Formula",
+      "doubt": "Why do we use √[(x₂-x₁)² + (y₂-y₁)²] for distance formula? Where does this formula come from, is it related to Pythagoras theorem?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 10,
+      "topic": "Resources and Development",
+      "subtopic": "Soil Erosion",
+      "doubt": "What is the difference between sheet erosion and gully erosion? Which one is more harmful for agriculture and why?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Electricity",
+      "subtopic": "Ohm's Law",
+      "doubt": "A wire of resistance 4Ω is bent to form a circle. What will be resistance across any diameter? Getting confused in the circuit",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Tissues",
+      "subtopic": "Plant Tissues",
+      "doubt": "Is xylem a simple tissue or complex tissue? My textbook says it's complex but MCQ answer key says simple, I'm confused",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Arithmetic Progressions",
+      "subtopic": "Sum of n Terms",
+      "doubt": "In sum formula Sn = n/2[2a + (n-1)d], when finding sum of first 20 terms, should I put n=20 or n=19? Keep making mistake here",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 10,
+      "topic": "Federalism",
+      "subtopic": "Coming Together vs Holding Together",
+      "doubt": "What's the actual difference between coming together federalism (USA) and holding together federalism (India)? Both seem same to me",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Heredity and Evolution",
+      "subtopic": "Mendel's Laws",
+      "doubt": "What is monohybrid cross? Explain why the ratio in F2 generation is 3:1 and what does this ratio represent in terms of genotype and phenotype?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Surface Areas and Volumes",
+      "subtopic": "Cylinder",
+      "doubt": "A cylinder and cone have same base and height. If volume of cone is 100cm³, what is volume of cylinder? Is there any direct formula?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Motion",
+      "subtopic": "Equations of Motion",
+      "doubt": "When should I use v² = u² + 2as instead of v = u + at? Both have velocity but I always pick the wrong one in problems",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 9,
+      "topic": "Drainage System",
+      "subtopic": "River Systems",
+      "doubt": "Why do rivers flowing west like Narmada and Tapi form estuaries but east flowing rivers form deltas? What causes this difference?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Statistics",
+      "subtopic": "Mean of Grouped Data",
+      "doubt": "For finding mean using assumed mean method, can I take any class mark as assumed mean or is there a rule? Does it affect final answer?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Carbon and its Compounds",
+      "subtopic": "Homologous Series",
+      "doubt": "How to write the structural formula of butanol? Is it different from butanoic acid? Always confused between -ol and -oic acid endings",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Probability",
+      "subtopic": "Basic Probability",
+      "doubt": "If I toss 2 coins together, what's probability of getting at least one head? Should I use P(A or B) formula or just count outcomes?",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Circles",
+      "subtopic": "Tangent Properties",
+      "doubt": "if two tangents are drawn from external point then why they are equal in length? not getting the proof",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Light Reflection and Refraction",
+      "subtopic": "Lens Formula",
+      "doubt": "pls solve: A convex lens of focal length 20cm forms image at 30cm. find object distance urgently exam tomorrow",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 10,
+      "topic": "Nationalism in India",
+      "subtopic": "Non-Cooperation Movement",
+      "doubt": "why gandhi ji called off non cooperation movement after chauri chaura incident only?? need answer for 5 marks question",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Number Systems",
+      "subtopic": "Rationalization",
+      "doubt": "how to rationalize 1/√5+√2 getting confused in which one to multiply",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Force and Laws of Motion",
+      "subtopic": "Newton's Third Law",
+      "doubt": "if action and reaction are equal and opposite then how does anything move??? this makes no sense to me",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Pair of Linear Equations",
+      "subtopic": "Substitution Method",
+      "doubt": "x+y=14 and x-y=4 solve by substitution method pls show steps getting different answer than book",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Magnetic Effects of Current",
+      "subtopic": "Fleming's Rules",
+      "doubt": "whats the difference between flemings left hand rule and right hand rule always getting confused which one to use when",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 9,
+      "topic": "Constitutional Design",
+      "subtopic": "Constitution Making",
+      "doubt": "why did it take 2 years 11 months to make indian constitution when other countries made faster?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Heron's Formula",
+      "subtopic": "Area of Triangle",
+      "doubt": "sides are 12cm 16cm 20cm find area using herons formula not getting how to calculate s first",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Improvement in Food Resources",
+      "subtopic": "Crop Production",
+      "doubt": "what is difference between kharif and rabi crops which season they grow teacher said but i forgot pls tell with examples",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Trigonometry",
+      "subtopic": "Trigonometric Identities",
+      "doubt": "prove that (1+tanA)² + (1-tanA)² = 2sec²A not able to solve tried many times",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "How Do Organisms Reproduce",
+      "subtopic": "Asexual Reproduction",
+      "doubt": "whats binary fission and multiple fission?? both seem same thing or is there any difference give examples also",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 10,
+      "topic": "Manufacturing Industries",
+      "subtopic": "Industrial Location",
+      "doubt": "why are jute mills concentrated in west bengal only and not in other states explain the reasons",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Linear Equations in Two Variables",
+      "subtopic": "Graphical Method",
+      "doubt": "for equation 2x+3y=6 how to plot graph on paper not understanding how to find points",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Chemical Reactions and Equations",
+      "subtopic": "Balancing Equations",
+      "doubt": "how to balance Fe + H2O → Fe3O4 + H2 tried hit and trial method but not getting it balanced pls help",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Real Numbers",
+      "subtopic": "Euclid's Division Lemma",
+      "doubt": "Use Euclid's division algorithm to find the HCF of 867 and 255. Also, express the HCF in the form 867m + 255n where m and n are integers.",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Chemical Reactions and Equations",
+      "subtopic": "Types of Chemical Reactions",
+      "doubt": "What happens when a solution of sodium sulphate is added to a solution of barium chloride taken in a test tube? Write the balanced chemical equation for the reaction and name the type of reaction.",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 9,
+      "topic": "The French Revolution",
+      "subtopic": "Causes of Revolution",
+      "doubt": "Describe the circumstances leading to the outbreak of revolutionary protest in France. Explain any three causes that led to the French Revolution.",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Triangles",
+      "subtopic": "Congruence of Triangles",
+      "doubt": "In the given figure, AB = AC and D is the mid-point of BC. Prove that: (i) △ABD ≅ △ACD (ii) AD is perpendicular to BC (iii) AD bisects ∠A",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Work and Energy",
+      "subtopic": "Kinetic Energy",
+      "doubt": "An object of mass 15 kg is moving with a uniform velocity of 4 m/s. What is the kinetic energy possessed by the object? If the velocity is increased to 8 m/s, what will be the new kinetic energy?",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Some Applications of Trigonometry",
+      "subtopic": "Heights and Distances",
+      "doubt": "A circus artist is climbing a 20 m long rope, which is tightly stretched and tied from the top of a vertical pole to the ground. Find the height of the pole, if the angle made by the rope with the ground level is 30°. (Use √3 = 1.732)",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 10,
+      "topic": "Sectors of the Indian Economy",
+      "subtopic": "Primary, Secondary and Tertiary Sectors",
+      "doubt": "Compare the employment conditions prevailing in the organised and unorganised sectors. Give any four points of comparison highlighting the differences between the two sectors.",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Metals and Non-metals",
+      "subtopic": "Reactivity Series",
+      "doubt": "An element X forms an oxide X₂O₃ which is acidic in nature. Predict the position of element X in the periodic table. Would you call element X a metal or a non-metal? Give reasons for your answer.",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Quadrilaterals",
+      "subtopic": "Properties of Parallelogram",
+      "doubt": "ABCD is a parallelogram and AP and CQ are perpendiculars from vertices A and C on diagonal BD respectively. Show that: (i) △APB ≅ △CQD (ii) AP = CQ",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Sound",
+      "subtopic": "Reflection of Sound",
+      "doubt": "A man standing between two parallel cliffs fires a gun. He hears the first echo after 1.5 seconds and the second echo after 2.5 seconds. If the speed of sound is 340 m/s, calculate the distance between the two cliffs.",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 10,
+      "topic": "Money and Credit",
+      "subtopic": "Formal and Informal Sectors of Credit",
+      "doubt": "Why do banks ask for collateral against loans? Explain by giving reasons. Also, mention any two differences between formal sector loans and informal sector loans.",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Areas Related to Circles",
+      "subtopic": "Area of Sector and Segment",
+      "doubt": "A chord of a circle of radius 14 cm subtends an angle of 120° at the centre. Find the area of the corresponding: (i) minor segment (ii) major sector (Use π = 22/7 and √3 = 1.732)",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Life Processes",
+      "subtopic": "Excretory System",
+      "doubt": "Describe the structure and functioning of nephrons in human kidney. Explain the process of urine formation including filtration, reabsorption and secretion.",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Statistics",
+      "subtopic": "Mean, Median and Mode",
+      "doubt": "What is the difference between histogram and frequency polygon? When should we use frequency polygon instead of histogram for representing data?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 9,
+      "topic": "Climate",
+      "subtopic": "Monsoon System",
+      "doubt": "Describe the regional variations in the climatic conditions of India with the help of suitable examples. Explain how the following factors affect the climate of India: (i) Latitude (ii) Altitude (iii) Distance from sea",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Polynomials",
+      "subtopic": "Division Algorithm",
+      "doubt": "Teacher gave hw - divide 3x³ + x² + 2x + 5 by g(x) = x² + 2x + 1 and verify division algorithm. Done division but verification not matching what am i doing wrong??",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Atomic Structure",
+      "subtopic": "Valency",
+      "doubt": "My friend says valency of carbon is 4 always but I saw somewhere carbon can show valency of 2 also like in CO. Which one is right? Confused for test",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 10,
+      "topic": "Democratic Politics",
+      "subtopic": "Political Parties",
+      "doubt": "Question: Suggest any three measures to reform political parties in India. (Board exam type 3 mark question) Need points that will get full marks",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Circles",
+      "subtopic": "Angle Subtended by Arc",
+      "doubt": "Sir taught: angle subtended by an arc at centre is double the angle at any point on remaining part of circle but Why?? Need the actual reason behind this theorem",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Periodic Classification",
+      "subtopic": "Trends in Periodic Table",
+      "doubt": "Q. Element X has atomic number 17. Where will it be placed in periodic table? Justify your answer by giving its group number, period number and reason. This was in sample paper",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Coordinate Geometry",
+      "subtopic": "Section Formula",
+      "doubt": "The line segment joining points A(2,3) and B(6,-5) is divided by point P in ratio 3:1. Find coordinates of P using section formula. Book answer (5, -3) but I'm getting something else",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Natural Resources",
+      "subtopic": "Biogeochemical Cycles",
+      "doubt": "Explain the nitrogen cycle. What is the difference between nitrogen fixation, nitrification, and denitrification? Which organisms are involved in each process?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 9,
+      "topic": "Electoral Politics",
+      "subtopic": "Election Process",
+      "doubt": "What is the role of Election Commission during elections? Explain at least 4 functions - this came in half yearly exam last year checking past papers",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Surface Areas and Volumes",
+      "subtopic": "Combination of Solids",
+      "doubt": "CBSE 2023 question was: A toy is in form of cone mounted on hemisphere. Radius 3.5cm, total height 15.5cm. Find surface area. I can do separately but how to handle the combined base part?",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Electricity",
+      "subtopic": "Electric Power",
+      "doubt": "Two lamps, one rated 100W at 220V and other 60W at 220V are connected in series to 220V supply. Which one will glow brighter and why? Logic is not clear",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Social Science",
+      "grade": 10,
+      "topic": "Globalization",
+      "subtopic": "Impact of Globalization",
+      "doubt": "Case study question: MNC shifted production from USA to India. Explain how this decision benefits: (a) the MNC (b) Indian consumers (c) Indian workers. Need answer for all 3 parts",
+      "type_of_explanation": "detailed_answer"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 9,
+      "topic": "Constructions",
+      "subtopic": "Angle Bisector",
+      "doubt": "Construction: Draw angle ABC = 60° and bisect it using compass. Steps in book are there but why does this construction actually give us the exact bisector? What's the geometry behind it?",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Science",
+      "grade": 9,
+      "topic": "Diversity in Living Organisms",
+      "subtopic": "Classification Hierarchy",
+      "doubt": "Arrange in correct sequence from highest to lowest: Species, Kingdom, Phylum, Order, Class, Family, Genus. Always get confused in the middle levels",
+      "type_of_explanation": "concept_explanation"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "topic": "Arithmetic Progressions",
+      "subtopic": "nth Term",
+      "doubt": "Sample paper Q: How many terms of AP 9, 17, 25, ... must be taken to give a sum of 636? Used formula Sn = n/2[2a+(n-1)d] getting quadratic equation n²+n-636=0 is this right approach?",
+      "type_of_explanation": "step_by_step_solution"
+    },
+    {
+      "subject": "Science",
+      "grade": 10,
+      "topic": "Our Environment",
+      "subtopic": "Ecosystem",
+      "doubt": "Difference between food chain and food web? Also why is energy transfer only 10% at each level - where does remaining 90% go? Need to understand both concepts clearly",
+      "type_of_explanation": "concept_explanation"
+    }
+  ]
+}
