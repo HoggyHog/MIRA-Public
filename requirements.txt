@@ -1,0 +1,35 @@
+# Core web framework
+fastapi==0.115.14
+uvicorn==0.32.1
+python-multipart==0.0.19
+pydantic==2.10.5
+aiofiles==24.1.0
+
+# LLM providers
+openai==1.99.9
+anthropic>=0.34.0
+google-generativeai>=0.8.0
+mistralai>=1.0.0
+
+# LangChain and LangSmith
+langchain==0.3.27
+langchain-community==0.3.27
+langchain-openai==0.3.30
+langsmith==0.4.14
+tiktoken==0.11.0
+
+# Vector database
+chromadb>=0.5.0
+
+# PDF processing
+PyPDF2==3.0.1
+pypdf==6.0.0
+
+# Image processing and OCR
+google-cloud-vision==3.10.2
+Pillow==11.3.0
+
+# Utilities
+python-dotenv==1.0.0
+youtube-transcript-api==1.2.2
+regex==2025.7.34
